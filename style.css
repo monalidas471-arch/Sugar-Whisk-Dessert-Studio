@@ -199,6 +199,7 @@ nav a:hover, nav a.active {
 /* --- 5. CONTACT & FOOTER --- */
 .contact-layout {
   max-width: 750px;
+  text-align: center;
   margin: auto;
   background: white;
   padding: 35px;
