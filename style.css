@@ -207,25 +207,7 @@ nav a:hover, nav a.active {
   box-shadow: 0 8px 25px rgba(93, 62, 70, 0.09);
 }
 
-.contact-form label {
-  display: block;
-  font-weight: 800;
-  margin: 12px 0 5px;
-  color: #8B5964;
-}
 
-.contact-form input, .contact-form textarea {
-  width: 100%;
-  padding: 12px;
-  border: 2px solid #F2E3E4;
-  border-radius: 10px;
-  font-family: inherit;
-  background: #FFFDFC;
-}
-
-.contact-form textarea {
-  min-height: 120px;
-}
 
 footer {
   background: #59434B;
